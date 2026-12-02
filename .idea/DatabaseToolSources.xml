@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DatabaseToolSources">
+    <data-source name="127.0.0.1" uuid="eae23f89-3849-4675-ab6e-df1cb8251e9e" type="MYSQL">
+      <base-info connect-type="DB_DEFAULT" product="MySQL" version="9.7.4" major-version="9" minor-version="7" jdbc-name="MySQL Connector/J" jdbc-version="mysql-connector-j-9.7.0 (Revision: 0aade1f13bcc98faf7dda5c02e782481eb291f62)" jdbc-major-version="9" jdbc-minor-version="7" />
+      <user-name>root</user-name>
+      <schema-mapping>
+        <introspection-scope>
+          <node kind="schema">
+            <name qname="fastapi_db" operator="@" />
+            <name qname="mysql" operator="@" />
+            <name qname="performance_schema" operator="@" />
+            <name qname="RUNOOB" operator="@" />
+            <name qname="student_manage_system" operator="@" />
+          </node>
+        </introspection-scope>
+      </schema-mapping>
+      <choose-schema-mapping>
+        <introspection-scope>
+          <node kind="schema">
+            <name qname="fastapi_db" operator="@" />
+          </node>
+        </introspection-scope>
+      </choose-schema-mapping>
+      <use-database kind="schema">
+        <name qname="fastapi_db" operator="@" />
+      </use-database>
+      <url>jdbc:mysql://127.0.0.1:3306/</url>
+      <remarks />
+      <vm-options />
+      <driver-info id="mysql8" />
+      <ssh-properties enabled="false" />
+      <jdbc-additional-properties>
+        <property name="allowPublicKeyRetrieval" value="true" />
+        <property name="characterSetResults" value="utf8" />
+        <property name="serverTimezone" value="Asia/Shanghai" />
+        <property name="zeroDateTimeBehavior" value="CONVERT_TO_NULL" />
+        <property name="characterEncoding" value="utf8" />
+        <property name="useTimezone" value="true" />
+        <property name="yearIsDateType" value="false" />
+      </jdbc-additional-properties>
+      <ssl-config enabled="false">
+        <uuid>01ec7bad-10ba-4223-b5b7-4c50519633a6</uuid>
+        <caFile />
+        <clientCertificateFile />
+        <clientKeyFile />
+        <sslMode>REQUIRE</sslMode>
+      </ssl-config>
+    </data-source>
+  </component>
+</project>
